@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f1a0f">
+  <!-- Primary SEO -->
+  <title>Payment Method Checkout Animation | mrchandrayee</title>
+  <meta name="description" content="A smooth animated payment method checkout UI with card flip, selection states and confirmation flow. Pure HTML, CSS & JavaScript.">
+  <meta name="author" content="mrchandrayee">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mrchandrayee.github.io/payment-method-checkout-animation/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mrchandrayee.github.io/payment-method-checkout-animation/">
+  <meta property="og:title" content="Payment Method Checkout Animation | mrchandrayee">
+  <meta property="og:description" content="A smooth animated payment method checkout UI with card flip, selection states and confirmation flow. Pure HTML, CSS & JavaScript.">
+  <meta property="og:image" content="https://mrchandrayee.github.io/payment-method-checkout-animation/preview.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://mrchandrayee.github.io/payment-method-checkout-animation/">
+  <meta name="twitter:title" content="Payment Method Checkout Animation | mrchandrayee">
+  <meta name="twitter:description" content="A smooth animated payment method checkout UI with card flip, selection states and confirmation flow. Pure HTML, CSS & JavaScript.">
+  <meta name="twitter:image" content="https://mrchandrayee.github.io/payment-method-checkout-animation/preview.png">
+  <meta name="twitter:creator" content="@mrchandrayee">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Payment Method Checkout Animation",
+    "description": "A smooth animated payment method checkout UI with card flip, selection states and confirmation flow. Pure HTML, CSS & JavaScript.",
+    "url": "https://mrchandrayee.github.io/payment-method-checkout-animation/",
+    "author": { "@type": "Person", "name": "mrchandrayee", "url": "https://github.com/mrchandrayee" },
+    "applicationCategory": "WebApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="browser"><span class="dots"><i></i><i></i><i></i></span><b>Payment Method — <em>HTML</em> · <strong>CSS</strong> · <mark>JS</mark></b><small>localhost / checkout</small></div>
+<header><small>COMPONENT · 90</small><h1>Payment Method<br><span>Animation</span></h1></header>
+<main class="checkout" id="checkout">
+  <nav class="topbar"><div class="brand"><b>▣</b> SABLE <span>CHECKOUT</span></div><div class="steps"><span>● Your bag</span><i>—</i><span>● Delivery</span><i>—</i><b>③ Payment</b></div></nav>
+  <section class="content">
+    <aside class="summary">
+      <div class="card-wrap" id="cardWrap">
+        <div class="bank-card" id="bankCard">
+          <div class="card-front">
+            <div class="card-top"><span class="chip"></span><span class="contactless">)))</span><b>SABLE<small>RESERVE</small></b></div>
+            <div class="card-number" id="previewNumber">•••• &nbsp; •••• &nbsp; •••• &nbsp; 4242</div>
+            <div class="card-bottom"><div><small>CARDHOLDER</small><b id="previewName">A. HASIB</b></div><div><small>EXPIRES</small><b id="previewExpiry">••/••</b></div><strong>VISA</strong></div>
+          </div>
+          <div class="card-back"><div class="magstripe"></div><div class="signature"><span></span><b id="previewCvc">•••</b></div><small>For your security, never share your card details.</small><strong>VISA</strong></div>
+        </div>
+      </div>
+      <div class="order"><small>YOUR ORDER</small><div><b>Reserve membership</b><strong>$1,180.00</strong></div><p>Annual · renews Aug 2027</p><div><b>Priority delivery</b><strong class="included">Included</strong></div><div><b>Estimated tax</b><strong>$68.00</strong></div><hr><div class="total"><b>Total due today</b><strong>$1,248.00</strong></div></div>
+    </aside>
+    <section class="form-panel">
+      <div class="form-copy"><h2>Payment details</h2><p>Enter your card to complete the transaction.</p></div>
+      <form id="paymentForm">
+        <label>CARDHOLDER NAME<input id="name" autocomplete="cc-name" value="A. HASIB" required></label>
+        <label>CARD NUMBER<div class="input-wrap"><input id="number" inputmode="numeric" autocomplete="cc-number" value="4242 4242 4242 4242" maxlength="19" required><b id="brandMark">VISA</b></div></label>
+        <div class="row"><label>EXPIRY DATE<div class="input-wrap"><input id="expiry" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/YY" maxlength="5" required></div></label><label>CVC · back of card<div class="input-wrap"><input id="cvc" inputmode="numeric" autocomplete="cc-csc" placeholder="•••" maxlength="4" required></div></label></div>
+        <label class="save"><input type="checkbox" checked> <span><b>Save this card for next time</b><small>Stored by Sable, never by the merchant</small></span></label>
+        <button class="pay" id="payButton" type="submit"><span class="lock">♙</span> <span id="payText">Pay $1,248.00</span> <b>→</b></button>
+      </form>
+      <div class="security"><span>◉ PCI-DSS Level 1</span><span>▣ 256-bit TLS</span></div>
+    </section>
+  </section>
+  <section class="processing" id="processing" aria-live="polite"><div class="process-card" id="processCard"></div><div class="loader"></div><b id="processTitle">Authorising with your bank</b><small id="processSub">Visa •••• 4242 · $1,248.00</small><button id="again" type="button">Run it again</button></section>
+</main>
+<p class="footnote">DEMO CHECKOUT · NO REAL PAYMENT IS PROCESSED</p>
+<script src="app.js"></script></body></html>
